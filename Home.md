@@ -1,6 +1,6 @@
-Welcome to the SE2-RESTPep wiki!
+### Welcome to the SE2-RESTPep wiki!
 
-Developers:
+#### Developers:
 
 * Ivan Berra
 * Marcello Meschini
@@ -8,6 +8,6 @@ Developers:
 * Dmitry Golyshev
 * Mattia Carolo
 
-Apiary: https://se2restpep.docs.apiary.io/
+**Apiary**: https://se2restpep.docs.apiary.io/
 
-Heroku: https://se2-restpep-project.herokuapp.com/ 
+**Heroku**: https://se2-restpep-project.herokuapp.com/ 
